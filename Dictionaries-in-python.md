@@ -8,6 +8,6 @@ For loop for dicts
 
 ## How to loop throug dictionary using keys
 
-`for key,value in dict.items():
+`for key,value in dict.items(): <br>
     print(dict[key])`
 
